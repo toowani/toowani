@@ -1,20 +1,77 @@
-### 안녕하세요, 김창완(wani)입니다
+<div align="center">
 
-GIST 전기전자컴퓨터공학과 3학년입니다.
-LLM과 함께 개발하는 환경을 만들고, 에이전트가 "됐다"고 보고한 것을 **측정으로 확인하는 구조**를 만드는 데 관심이 많습니다.
+# Changwan Kim <sub><sup>김창완 · wani</sup></sub>
 
-**지금 하고 있는 일**
+**EECS @ GIST** — I build agentic AI workflows, developer tools, and things that make sound.
 
-- Spec 기반 개발환경: 결정은 대화가 아니라 파일에 남기고, 에이전트마다 역할과 경계를 나눕니다.
-- LLM 평가: LLM Judge, 평가셋 설계, 재실행 일치율처럼 "정말 나아졌는가"를 숫자로 확인합니다.
-- 개발 도구: 테스트와 CI가 붙은 작은 CLI 도구를 만들고, 처음 쓰는 사람 기준으로 문서를 씁니다.
+[![Website](https://img.shields.io/badge/cv.toowani.com-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://cv.toowani.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toowani)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/toowani)
 
-**대표 프로젝트**
+</div>
 
-| 프로젝트 | 설명 | |
-|---|---|---|
-| [supply-chain-agent](https://github.com/toowani/supply-chain-agent) | SW 공급망 스캐닝 에이전트. LLM은 권고문에서 조건만 추출하고 판정은 코드가 합니다. | Python · pytest 131 · CI |
-| [runcat-ai-usage](https://github.com/toowani/runcat-ai-usage) | Claude Code·Codex 사용량 메뉴바 도구 기여. 만료된 로그인 자동 갱신, KST 표시, README 재작성. | Python · fork 기여 |
-| [discord-export-bot](https://github.com/toowani/discord-export-bot) | Discord 대화 내보내기·AI 요약 봇. Cloudflare Workers 무료 플랜에서 동작합니다. | TypeScript strict · CI |
+---
 
-**Links** · [cv.toowani.com](https://cv.toowani.com)
+### About
+
+- **Agentic AI in practice** — I run multi-session Claude Code setups: specs instead of chat history, clear roles per agent, and measurements instead of "done" reports.
+- **LLM evaluation** — LLM-as-judge scoring, benchmark design, and re-run consistency checks to tell whether a model or prompt actually got better.
+- **Audio, video & multimodal** — audio embeddings, multi-camera video pipelines, and gesture-driven interactive media.
+- **Off the keyboard** — vocals and songwriting in the hip-hop crew P4L, and lead &amp; editor of the GIST podcast *P4L*.
+
+### Tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,java,pytorch,tensorflow&theme=dark" alt="Languages and ML" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=cloudflare,githubactions,fastapi,nodejs,react,blender,unity,git&theme=dark" alt="Infra and tools" />
+</p>
+
+### Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/supply-chain-agent">supply-chain-agent</a></b><br />
+      <sub>Software supply-chain scanning agent. The LLM only extracts trigger conditions from advisories; code makes the call.</sub><br />
+      <sub><code>Python</code> <code>LLM</code> <code>SBOM</code> <code>pytest + CI</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/runcat-ai-usage">runcat-ai-usage</a></b><br />
+      <sub>Claude Code &amp; Codex usage limits in the macOS menu bar. Contributed auto login renewal, KST resets, and the README.</sub><br />
+      <sub><code>Python</code> <code>Dev tool</code> <code>Open source</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/discord-export-bot">discord-export-bot</a></b><br />
+      <sub>Export Discord channels and threads to JSON with an optional AI summary, on the Cloudflare Workers free plan.</sub><br />
+      <sub><code>TypeScript</code> <code>Cloudflare Workers</code> <code>CI</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/type-beat-digging">type-beat-digging</a></b><br />
+      <sub>Find hip-hop type beats that sound like a reference track: Demucs vocal removal, PANNs embeddings, ChromaDB search.</sub><br />
+      <sub><code>Python</code> <code>Audio AI</code> <code>FastAPI</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/HandSymphony">HandSymphony</a></b><br />
+      <sub>Interactive media art that turns real-time hand tracking into visuals and sound.</sub><br />
+      <sub><code>JavaScript</code> <code>MediaPipe</code> <code>Web Audio</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/2026_deeplearning_termproject">wand gesture recognition</a></b><br />
+      <sub>Deep learning team project: classifying magic-wand gestures with CNN and transfer-learning ensembles.</sub><br />
+      <sub><code>PyTorch</code> <code>Computer vision</code></sub>
+    </td>
+  </tr>
+</table>
+
+### Highlights
+
+- 🏆 Excellence Award (2nd), 2026 Art Korea Lab AI Art Hackathon *Human in the Loop*
+- 🔬 Undergraduate research intern, GIST IRR Lab (2026 –)
+- 🎓 UC Berkeley Summer Session 2026 — CS188 Artificial Intelligence
+
+<div align="right"><sub>Gwangju, Korea · KST (UTC+9)</sub></div>
