@@ -32,38 +32,38 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/toowani/motion-care">motion-care</a></b><br />
+      <sub>In-car motion-sickness care app for Hyundai's Pleos platform. Scores sickness risk from vehicle signals, then responds with low-frequency sound, ventilation, and voice guidance, and learns each rider's own threshold. Team CRAVE, Pleos Connect contest.</sub><br />
+      <sub><code>Kotlin</code> <code>Python simulator</code> <code>Vehicle APIs</code> <code>Android</code></sub>
+    </td>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/toowani/supply-chain-agent">supply-chain-agent</a></b><br />
       <sub>Software supply-chain scanning agent. The LLM only extracts trigger conditions from advisories; code makes the call.</sub><br />
       <sub><code>Python</code> <code>LLM</code> <code>SBOM</code> <code>pytest + CI</code></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/toowani/runcat-ai-usage">runcat-ai-usage</a></b><br />
       <sub>Claude Code &amp; Codex usage limits in the macOS menu bar. Contributed auto login renewal, KST resets, and the README.</sub><br />
       <sub><code>Python</code> <code>Dev tool</code> <code>Open source</code></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/toowani/discord-export-bot">discord-export-bot</a></b><br />
       <sub>Export Discord channels and threads to JSON with an optional AI summary, on the Cloudflare Workers free plan.</sub><br />
       <sub><code>TypeScript</code> <code>Cloudflare Workers</code> <code>CI</code></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/toowani/type-beat-digging">type-beat-digging</a></b><br />
       <sub>Find hip-hop type beats that sound like a reference track: Demucs vocal removal, PANNs embeddings, ChromaDB search.</sub><br />
       <sub><code>Python</code> <code>Audio AI</code> <code>FastAPI</code></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/toowani/HandSymphony">HandSymphony</a></b><br />
       <sub>Interactive media art that turns real-time hand tracking into visuals and sound.</sub><br />
       <sub><code>JavaScript</code> <code>MediaPipe</code> <code>Web Audio</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/toowani/2026_deeplearning_termproject">wand gesture recognition</a></b><br />
-      <sub>Deep learning team project: classifying magic-wand gestures with CNN and transfer-learning ensembles.</sub><br />
-      <sub><code>PyTorch</code> <code>Computer vision</code></sub>
     </td>
   </tr>
 </table>
