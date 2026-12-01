@@ -4,7 +4,7 @@
 
 **EECS @ GIST** — I build agentic AI workflows, developer tools, and things that make sound.
 
-[![Website](https://img.shields.io/badge/cv.toowani.com-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://cv.toowani.com)
+[![Website](https://img.shields.io/badge/toowani.com-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://toowani.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toowani)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/toowani)
 
